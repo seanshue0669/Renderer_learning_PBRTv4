@@ -1,0 +1,47 @@
+# CMake build artifacts
+/build/
+/cmake-build-*/
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/CTestTestfile.cmake
+/install_manifest.txt
+/Makefile
+/compile_commands.json
+/.ninja_deps
+/.ninja_log
+/build.ninja
+/rules.ninja
+
+# Compiled objects and binaries
+*.o
+*.obj
+*.lo
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+
+# Debug and profiler artifacts
+*.pdb
+*.idb
+*.ilk
+*.dSYM/
+
+# Logs and temp files
+*.log
+*.tmp
+
+# IDE and editor settings
+/.vscode/
+*.code-workspace
+
+# Visual Studio build folders
+/Debug/
+/Release/
+/x64/
+/Win32/
